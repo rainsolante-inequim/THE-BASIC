@@ -1,5 +1,6 @@
+import random
 def guess():
-    secret = 10
+    secret = random.randint(1,20)
     attempt = 0
 
     while True:
@@ -19,3 +20,4 @@ def guess():
 choice = input('Do you want to play a game of guess? ')
 if choice == "yes":
     guess()
+
